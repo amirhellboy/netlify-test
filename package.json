@@ -1,0 +1,14 @@
+{
+  "name": "netlify-test",
+  "version": "1.0.0",
+  "description": "Netlify test e-d-g-e",
+  "private": true,
+  "license": "MIT",
+  "scripts": {
+    "dev": "netlify dev",
+    "build": "echo 'No build step required'"
+  },
+  "devDependencies": {
+    "netlify-cli": "^26.0.0"
+  }
+}
